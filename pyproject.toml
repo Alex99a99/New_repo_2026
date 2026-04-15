@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "bdd-playwright-framework"
+version = "0.1.0"
+description = "BDD test framework using Behave and Playwright"
+authors = ["aadok"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.14.2"
+behave = "^1.3.3"
+playwright = "^1.58.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
